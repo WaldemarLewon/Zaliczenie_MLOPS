@@ -26,7 +26,7 @@ def predict(model:CatBoostClassifier, df_pred:pd.DataFrame, params:dict)->str|Pa
     plot_shap(model, df_pred[feature_columns])
     df_pred[target] = preds
     preds_path = MODELS_DIR / "preds.csv"
-    df_pred[["PassengerId", target]].to_csv(preds_path, index=False)
+    df_pred[["pass", target]].to_csv(preds_path, index=False)
 
     return preds_path
 

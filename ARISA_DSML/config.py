@@ -11,8 +11,8 @@ load_dotenv()
 PROJ_ROOT = Path(__file__).resolve().parents[1]
 logger.info(f"PROJ_ROOT path is: {PROJ_ROOT}")
 
-DATASET = "titanic"  # original competition dataset
-DATASET_TEST = "wesleyhowe/titanic-labelled-test-set"  # test set augmented with target labels
+DATASET = "student-habits-vs-academic-performance"  # original competition dataset
+DATASET_TEST = "jayaantanaath/student-habits-vs-academic-performance"  # test set augmented with target labels
 
 DATA_DIR = PROJ_ROOT / "data"
 RAW_DATA_DIR = DATA_DIR / "raw"
@@ -26,11 +26,12 @@ REPORTS_DIR = PROJ_ROOT / "reports"
 FIGURES_DIR = REPORTS_DIR / "figures"
 
 categorical = [
-    "Pclass",
-    "Sex",
-    "Embarked",
-    "Deck",
-    "Title",
+    "gender",
+    "part_time_job",
+    "diet_quality" ,
+    "parental_education_level" ,
+    "internet_quality" ,
+    "extracurricular_participation",
 ]
 
-target = "Survived"
+target = "pass"
