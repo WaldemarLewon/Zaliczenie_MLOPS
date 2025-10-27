@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 import shap
 
-from ARISA_DSML.config import FIGURES_DIR, MODELS_DIR, target
+from MLOPS_Zaleczenie_final.config import FIGURES_DIR, MODELS_DIR, target
 
 
 def plot_shap(model:CatBoostClassifier, df_plot:pd.DataFrame)->None:

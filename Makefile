@@ -25,23 +25,23 @@ clean:
 ## Lint using flake8 and black (use `make format` to do formatting)
 .PHONY: lint
 lint:
-	flake8 ARISA_DSML
+	flake8 MLOPS_Zaleczenie_final
 
 all:
 	requirements clean lint
 
 .PHONY: preprocess
 preprocess:
-	python -m ARISA_DSML.preproc
+	python -m MLOPS_Zaleczenie_final.preproc
 
 .PHONY: train
 train:
-	python -m ARISA_DSML.train
+	python -m MLOPS_Zaleczenie_final.train
 
 .PHONY: resolve
 resolve:
-	python -m ARISA_DSML.resolve
+	python -m MLOPS_Zaleczenie_final.resolve
 
 .PHONY: predict
 predict:
-	python -m ARISA_DSML.predict
+	python -m MLOPS_Zaleczenie_final.predict

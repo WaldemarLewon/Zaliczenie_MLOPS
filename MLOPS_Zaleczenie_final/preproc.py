@@ -9,7 +9,7 @@ from kaggle.api.kaggle_api_extended import KaggleApi
 from loguru import logger
 import pandas as pd
 
-from ARISA_DSML.config import DATASET, DATASET_TEST, PROCESSED_DATA_DIR, RAW_DATA_DIR
+from MLOPS_Zaleczenie_final.config import DATASET, DATASET_TEST, PROCESSED_DATA_DIR, RAW_DATA_DIR
 
 
 def get_raw_data(dataset:str=DATASET, dataset_test:str=DATASET_TEST)->None:

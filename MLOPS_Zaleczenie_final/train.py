@@ -10,7 +10,7 @@ import pandas as pd
 import plotly.graph_objects as go
 from sklearn.model_selection import train_test_split
 
-from ARISA_DSML.config import (
+from MLOPS_Zaleczenie_final.config import (
     FIGURES_DIR,
     MODELS_DIR,
     PROCESSED_DATA_DIR,
